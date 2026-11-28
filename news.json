@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-27T19:49:49+00:00",
+  "updated": "2026-11-28T18:42:32+00:00",
   "mode": "keywords",
   "items": [
+    {
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "source": "Decrypt",
+      "published": "2026-11-28T17:01:02+00:00",
+      "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks."
+    },
     {
       "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
@@ -29,13 +36,6 @@
       "source": "The Block",
       "published": "2026-11-27T10:45:02+00:00",
       "summary": "Japan’s central bank warned that stablecoins and tokenized deposits need safeguards to prevent fragmentation across the financial system."
-    },
-    {
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "source": "CoinDesk",
-      "published": "2026-11-27T11:07:17+00:00",
-      "summary": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems."
     }
   ]
 }
