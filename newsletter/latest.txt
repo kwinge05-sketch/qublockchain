@@ -1,35 +1,35 @@
-Subject: Quinnipiac Blockchain: this week in blockchain (Nov 24)
+Subject: Quinnipiac Blockchain: this week in blockchain (Dec 1)
 
-QUINNIPIAC BLOCKCHAIN - Week of November 24, 2026
+QUINNIPIAC BLOCKCHAIN - Week of December 1, 2026
 
 Here are the five biggest blockchain stories this week, plus what's coming up at the club.
 
 TOP STORIES THIS WEEK
 
-Base makes quantum security a 2027 priority as regulators warn of risks
-Cointelegraph
-Base creator Jesse Pollak says the upcoming Everest upgrade will help prepare wallets for future quantum threats, although further changes will be needed.
-https://cointelegraph.com/interview/base-quantum-security-2027-priority-regulators-warn-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-
-Citi Says Customers Are Responsible When AI Banking Agents Go Rogue—Even After a Hack
+Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking
 Decrypt
-Citibank’s updated terms put customers on the hook for outside AI agents, including leaked logins.
-https://decrypt.co/383677/citi-customers-responsible-ai-banking-agents-rogue-hack
+Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.
+https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking
 
-North Korea Moves $247 Million of Binance Hack Loot Through Bitcoin Mixers
+Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault
+Bitcoin Magazine
+Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fun
+https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday
+
+Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization
+CoinDesk
+Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.
+https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization
+
+Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier
+Bitcoin Magazine
+▶ Bitcoin Magazine Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier Tokenized stocks are here, and Robinhood says the U. This post Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next
+https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier
+
+House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets
 Decrypt
-Roughly a month after the $6.4 billion hack, Elliptic says nearly all of the coinjoin mixing was coordinated by one person who “refuses to block funds such as these."
-https://decrypt.co/383844/north-korea-247-million-binance-hack-bitcoin-mixers
-
-US seeks to recover $1.1B in crypto stolen in North Korea-linked Binance hack
-Cointelegraph
-US prosecutors are seeking control of stolen USDC, while Elliptic says hackers have moved $247 million through Bitcoin mixers.
-https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-
-Grayscale’s new 2x leveraged Zcash ETF takes 13% opening day tumble
-The Block
-Grayscale’s ZECX debuted less than three months after its spot Zcash ETF began trading on NYSE Arca.
-https://www.theblock.co/news/business/2026-11-23-grayscale-launches-2x-zcash-etf-three-months-spot-fund-debut-445407
+Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.
+https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets
 
 UPCOMING EVENTS
 
