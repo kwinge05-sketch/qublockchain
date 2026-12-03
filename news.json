@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-02T08:32:23+00:00",
+  "updated": "2026-12-03T13:09:34+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "source": "Decrypt",
-      "published": "2026-11-28T17:01:02+00:00",
-      "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks."
+      "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+      "source": "The Block",
+      "published": "2026-12-02T16:50:18+00:00",
+      "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners."
     },
     {
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+      "source": "The Block",
+      "published": "2026-12-02T10:37:26+00:00",
+      "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins."
+    },
+    {
+      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+      "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
       "source": "CoinDesk",
-      "published": "2026-12-01T13:00:00+00:00",
-      "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets."
+      "published": "2026-12-03T07:28:07+00:00",
+      "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why r"
     },
     {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-01T09:49:59+00:00",
-      "summary": "Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft."
+      "published": "2026-12-03T08:21:03+00:00",
+      "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday."
     },
     {
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-01T22:25:41+00:00",
-      "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date."
-    },
-    {
-      "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
-      "link": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
-      "source": "Bitcoin Magazine",
-      "published": "2026-12-01T15:40:35+00:00",
-      "summary": "Bitcoin Magazine Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 The Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscal"
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "source": "CoinDesk",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly."
     }
   ]
 }
