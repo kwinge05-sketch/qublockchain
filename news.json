@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-03T13:09:34+00:00",
+  "updated": "2026-12-04T19:38:19+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
-      "source": "The Block",
-      "published": "2026-12-02T16:50:18+00:00",
-      "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners."
-    },
-    {
-      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
-      "source": "The Block",
-      "published": "2026-12-02T10:37:26+00:00",
-      "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins."
-    },
-    {
-      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-      "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
       "source": "CoinDesk",
-      "published": "2026-12-03T07:28:07+00:00",
-      "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why r"
+      "published": "2026-12-04T15:10:31+00:00",
+      "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is "
+    },
+    {
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+      "source": "The Block",
+      "published": "2026-12-03T17:50:49+00:00",
+      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities."
+    },
+    {
+      "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
+      "link": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
+      "source": "Bitcoin Magazine",
+      "published": "2026-12-04T16:05:00+00:00",
+      "summary": "Bitcoin Magazine Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed Espresso Systems unveiled PQSB, a hash-based method it says lets holders protect bitcoin against quantum and AI-driven attacks t"
     },
     {
       "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
@@ -31,11 +31,11 @@
       "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday."
     },
     {
-      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-      "source": "CoinDesk",
-      "published": "2026-12-02T14:00:00+00:00",
-      "summary": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly."
+      "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+      "source": "The Block",
+      "published": "2026-12-04T13:59:19+00:00",
+      "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems."
     }
   ]
 }
