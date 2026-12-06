@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:07:56+00:00",
+  "updated": "2026-12-06T19:05:00+00:00",
   "mode": "keywords",
   "items": [
     {
@@ -8,6 +8,13 @@
       "source": "CoinDesk",
       "published": "2026-12-04T15:10:31+00:00",
       "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is "
+    },
+    {
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T14:08:00+00:00",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
     },
     {
       "title": "Binance announces post-quantum upgrade for blockchain security",
@@ -29,13 +36,6 @@
       "source": "The Block",
       "published": "2026-12-04T13:59:19+00:00",
       "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems."
-    },
-    {
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-      "source": "Decrypt",
-      "published": "2026-12-02T21:16:04+00:00",
-      "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin."
     }
   ]
 }
