@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-08T00:22:01+00:00",
+  "updated": "2026-12-08T22:14:34+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-      "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-      "source": "Decrypt",
-      "published": "2026-12-07T11:40:49+00:00",
-      "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets."
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "source": "CoinDesk",
+      "published": "2026-12-08T15:52:56+00:00",
+      "summary": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization."
     },
     {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "published": "2026-12-07T19:33:43+00:00",
-      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack."
+      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+      "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "source": "CoinDesk",
+      "published": "2026-12-08T13:56:53+00:00",
+      "summary": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular."
     },
     {
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-06T14:08:00+00:00",
-      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
+      "published": "2026-12-08T15:29:27+00:00",
+      "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk."
     },
     {
-      "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
-      "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-      "source": "CoinDesk",
-      "published": "2026-12-07T23:21:40+00:00",
-      "summary": "A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets."
+      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+      "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-08T11:00:47+00:00",
+      "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit."
     },
     {
-      "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
-      "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
-      "source": "CoinDesk",
-      "published": "2026-12-07T10:09:20+00:00",
-      "summary": "The Bank of England (BoE) and the Financial Conduct Authority (FCA) are preparing for wider adoption of blockchain technology in U.K. wholesale financial markets."
+      "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
+      "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+      "source": "Bitcoin Magazine",
+      "published": "2026-12-08T19:25:16+00:00",
+      "summary": "Bitcoin Magazine Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements Anthropic has restricted Claude’s cryptographic attack research amid growing AI-driven cybersecurity and po"
     }
   ]
 }
