@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-06T19:05:00+00:00",
+  "updated": "2026-12-08T00:22:01+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "source": "CoinDesk",
-      "published": "2026-12-04T15:10:31+00:00",
-      "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is "
+      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+      "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+      "source": "Decrypt",
+      "published": "2026-12-07T11:40:49+00:00",
+      "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets."
+    },
+    {
+      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+      "source": "Decrypt",
+      "published": "2026-12-07T19:33:43+00:00",
+      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack."
     },
     {
       "title": "Payward wins conditional OCC approval for US national trust bank",
@@ -17,25 +24,18 @@
       "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
     },
     {
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-05T14:23:00+00:00",
-      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+      "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each",
+      "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+      "source": "CoinDesk",
+      "published": "2026-12-07T23:21:40+00:00",
+      "summary": "A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets."
     },
     {
-      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-      "source": "Decrypt",
-      "published": "2026-12-04T20:06:06+00:00",
-      "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade."
-    },
-    {
-      "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-      "source": "The Block",
-      "published": "2026-12-04T13:59:19+00:00",
-      "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems."
+      "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+      "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+      "source": "CoinDesk",
+      "published": "2026-12-07T10:09:20+00:00",
+      "summary": "The Bank of England (BoE) and the Financial Conduct Authority (FCA) are preparing for wider adoption of blockchain technology in U.K. wholesale financial markets."
     }
   ]
 }
