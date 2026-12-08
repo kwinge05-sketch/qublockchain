@@ -1,42 +1,37 @@
-Subject: Quinnipiac Blockchain: this week in blockchain (Dec 1)
+Subject: Quinnipiac Blockchain: this week in blockchain (Dec 8)
 
-QUINNIPIAC BLOCKCHAIN - Week of December 1, 2026
+QUINNIPIAC BLOCKCHAIN - Week of December 8, 2026
 
 Here are the five biggest blockchain stories this week, plus what's coming up at the club.
 
 TOP STORIES THIS WEEK
 
-Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking
+UK Regulators Target 2028 for Permanent Tokenized Securities Regime
 Decrypt
-Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.
-https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking
+The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.
+https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime
 
-Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault
-Bitcoin Magazine
-Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fun
-https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday
+Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero
+Decrypt
+Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.
+https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero
 
-Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization
+Payward wins conditional OCC approval for US national trust bank
+Cointelegraph
+The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.
+https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+
+U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each
 CoinDesk
-Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.
-https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization
+A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.
+https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each
 
-Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier
-Bitcoin Magazine
-▶ Bitcoin Magazine Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier Tokenized stocks are here, and Robinhood says the U. This post Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next
-https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier
-
-House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets
-Decrypt
-Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.
-https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets
+UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears
+CoinDesk
+The Bank of England (BoE) and the Financial Conduct Authority (FCA) are preparing for wider adoption of blockchain technology in U.K. wholesale financial markets.
+https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears
 
 UPCOMING EVENTS
-
-Intro to Blockchain Workshop
-Fri, Dec 4 · 5:15 PM | SB345 AI Lab
-A beginner-friendly session. No experience needed.
-https://quinnipiac.campusgroups.com/feeds?type=club&type_id=35573&tab=about
 
 Your second event title
 Fri, Dec 11 · 5:15 PM | Where it is
