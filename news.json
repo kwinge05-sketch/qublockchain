@@ -1,13 +1,34 @@
 {
-  "updated": "2026-12-10T01:20:07+00:00",
+  "updated": "2026-12-11T04:12:47+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "published": "2026-12-07T19:33:43+00:00",
-      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack."
+      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "source": "CoinDesk",
+      "published": "2026-12-10T16:25:10+00:00",
+      "summary": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve."
+    },
+    {
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T21:29:16+00:00",
+      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
+    },
+    {
+      "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+      "source": "The Block",
+      "published": "2026-12-10T05:20:00+00:00",
+      "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more."
+    },
+    {
+      "title": "US bill targets anonymous access to foreign AI hacking tools",
+      "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T12:06:40+00:00",
+      "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries."
     },
     {
       "title": "Introducing the Ethereum Kernel",
@@ -15,27 +36,6 @@
       "source": "Ethereum Foundation",
       "published": "2026-12-09T00:00:00+00:00",
       "summary": "Ethereum runs on work most people never see: client software updated for every upgrade, testing that keeps hard forks smooth, and security bugs handled discreetly before anyone can exploit them. Most of it is open source"
-    },
-    {
-      "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T13:30:00+00:00",
-      "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging."
-    },
-    {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "source": "Decrypt",
-      "published": "2026-12-09T20:46:04+00:00",
-      "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism."
-    },
-    {
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-      "link": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-      "source": "CoinDesk",
-      "published": "2026-12-09T17:14:15+00:00",
-      "summary": "Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and JPMorgan Asset Management say."
     }
   ]
 }
