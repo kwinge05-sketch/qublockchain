@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:12:47+00:00",
+  "updated": "2026-12-12T03:58:46+00:00",
   "mode": "keywords",
   "items": [
     {
@@ -10,6 +10,20 @@
       "summary": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve."
     },
     {
+      "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
+      "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
+      "source": "Bitcoin Magazine",
+      "published": "2026-12-11T14:55:00+00:00",
+      "summary": "Bitcoin Magazine Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design Block said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Prot"
+    },
+    {
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "source": "Decrypt",
+      "published": "2026-12-11T12:37:49+00:00",
+      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
+    },
+    {
       "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
       "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -17,25 +31,11 @@
       "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
     },
     {
-      "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-      "source": "The Block",
-      "published": "2026-12-10T05:20:00+00:00",
-      "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more."
-    },
-    {
-      "title": "US bill targets anonymous access to foreign AI hacking tools",
-      "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-10T12:06:40+00:00",
-      "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries."
-    },
-    {
-      "title": "Introducing the Ethereum Kernel",
-      "link": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
-      "source": "Ethereum Foundation",
-      "published": "2026-12-09T00:00:00+00:00",
-      "summary": "Ethereum runs on work most people never see: client software updated for every upgrade, testing that keeps hard forks smooth, and security bugs handled discreetly before anyone can exploit them. Most of it is open source"
+      "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
+      "link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
+      "source": "Bitcoin Magazine",
+      "published": "2026-12-11T18:40:20+00:00",
+      "summary": "Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the CLARITY Act 49-50, "
     }
   ]
 }
