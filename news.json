@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14T02:21:39+00:00",
+  "updated": "2026-12-15T08:21:07+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
-      "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
-      "source": "Bitcoin Magazine",
-      "published": "2026-12-11T14:55:00+00:00",
-      "summary": "Bitcoin Magazine Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design Block said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Prot"
+      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+      "source": "Decrypt",
+      "published": "2026-12-14T17:06:54+00:00",
+      "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability."
     },
     {
       "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
@@ -17,18 +17,18 @@
       "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
     },
     {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-10T21:29:16+00:00",
-      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
+      "published": "2026-12-14T13:00:03+00:00",
+      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027."
     },
     {
-      "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
-      "link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
-      "source": "Bitcoin Magazine",
-      "published": "2026-12-11T18:40:20+00:00",
-      "summary": "Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the CLARITY Act 49-50, "
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-14T21:51:41+00:00",
+      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18."
     },
     {
       "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
