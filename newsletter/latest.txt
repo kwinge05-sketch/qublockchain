@@ -1,42 +1,35 @@
-Subject: Quinnipiac Blockchain: this week in blockchain (Dec 8)
+Subject: Quinnipiac Blockchain: this week in blockchain (Dec 15)
 
-QUINNIPIAC BLOCKCHAIN - Week of December 8, 2026
+QUINNIPIAC BLOCKCHAIN - Week of December 15, 2026
 
 Here are the five biggest blockchain stories this week, plus what's coming up at the club.
 
 TOP STORIES THIS WEEK
 
-UK Regulators Target 2028 for Permanent Tokenized Securities Regime
+AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies
 Decrypt
-The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.
-https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime
+Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.
+https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government
 
-Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero
+Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears
 Decrypt
-Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.
-https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero
+Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.
+https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears
 
-Payward wins conditional OCC approval for US national trust bank
+UK launches inquiry into stablecoins, digital pound and tokenization
 Cointelegraph
-The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.
-https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.
+https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 
-U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each
+US regulator kicks off stablecoin licensing under new federal rules
+Cointelegraph
+The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.
+https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+
+Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks
 CoinDesk
-A mass confirmation of 103 nominees included two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.
-https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each
-
-UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears
-CoinDesk
-The Bank of England (BoE) and the Financial Conduct Authority (FCA) are preparing for wider adoption of blockchain technology in U.K. wholesale financial markets.
-https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears
-
-UPCOMING EVENTS
-
-Your second event title
-Fri, Dec 11 · 5:15 PM | Where it is
-One sentence about it.
-https://quinnipiac.campusgroups.com/feeds?type=club&type_id=35573&tab=about
+Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have 
+https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks
 
 Join on CampusGroups: https://quinnipiac.campusgroups.com/feeds?type=club&type_id=35573&tab=about
 Follow on LinkedIn: https://www.linkedin.com/company/blockchainqu/
