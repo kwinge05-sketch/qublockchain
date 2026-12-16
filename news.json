@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:21:07+00:00",
+  "updated": "2026-12-16T04:57:26+00:00",
   "mode": "keywords",
   "items": [
     {
@@ -10,32 +10,32 @@
       "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability."
     },
     {
-      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-      "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-      "source": "Decrypt",
-      "published": "2026-12-11T12:37:49+00:00",
-      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
-    },
-    {
-      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-14T13:00:03+00:00",
-      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027."
+      "published": "2026-12-15T21:47:40+00:00",
+      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds."
     },
     {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-14T21:51:41+00:00",
-      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18."
-    },
-    {
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
       "source": "CoinDesk",
-      "published": "2026-12-13T17:32:11+00:00",
-      "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have "
+      "published": "2026-12-15T17:43:48+00:00",
+      "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs."
+    },
+    {
+      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+      "source": "The Block",
+      "published": "2026-12-15T17:37:29+00:00",
+      "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF."
+    },
+    {
+      "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
+      "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+      "source": "Bitcoin Magazine",
+      "published": "2026-12-15T20:00:53+00:00",
+      "summary": "▶ Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real sec"
     }
   ]
 }
