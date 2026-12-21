@@ -1,35 +1,35 @@
-Subject: Quinnipiac Blockchain: this week in blockchain (Dec 15)
+Subject: Quinnipiac Blockchain: this week in blockchain (Dec 21)
 
-QUINNIPIAC BLOCKCHAIN - Week of December 15, 2026
+QUINNIPIAC BLOCKCHAIN - Week of December 21, 2026
 
 Here are the five biggest blockchain stories this week, plus what's coming up at the club.
 
 TOP STORIES THIS WEEK
 
-AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies
-Decrypt
-Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.
-https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government
+Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught
+Bitcoin Magazine
+▶ Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds
+https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught
 
-Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears
-Decrypt
-Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.
-https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears
+Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades
+Bitcoin Magazine
+▶ Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoi
+https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades
 
-UK launches inquiry into stablecoins, digital pound and tokenization
+SEC staff grants relief for Bullish, Equiniti stock tokenization
 Cointelegraph
-UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.
-https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.
+https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 
-US regulator kicks off stablecoin licensing under new federal rules
-Cointelegraph
-The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.
-https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw
+Decrypt
+The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.
+https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw
 
-Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks
-CoinDesk
-Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have 
-https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks
+Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks
+The Block
+Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.
+https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325
 
 Join on CampusGroups: https://quinnipiac.campusgroups.com/feeds?type=club&type_id=35573&tab=about
 Follow on LinkedIn: https://www.linkedin.com/company/blockchainqu/
