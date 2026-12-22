@@ -1,34 +1,13 @@
 {
-  "updated": "2026-12-21T20:05:41+00:00",
+  "updated": "2026-12-22T17:51:50+00:00",
   "mode": "keywords",
   "items": [
     {
-      "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-      "link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
-      "source": "Bitcoin Magazine",
-      "published": "2026-12-20T16:00:13+00:00",
-      "summary": "▶ Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds"
-    },
-    {
-      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-      "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-      "source": "Bitcoin Magazine",
-      "published": "2026-12-18T19:16:12+00:00",
-      "summary": "▶ Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoi"
-    },
-    {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-18T20:42:03+00:00",
-      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree."
-    },
-    {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "source": "Decrypt",
-      "published": "2026-12-16T18:19:29+00:00",
-      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries."
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "source": "CoinDesk",
+      "published": "2026-12-22T12:23:21+00:00",
+      "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
     },
     {
       "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
@@ -36,6 +15,27 @@
       "source": "The Block",
       "published": "2026-12-21T16:30:54+00:00",
       "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers."
+    },
+    {
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "source": "The Block",
+      "published": "2026-12-22T04:45:00+00:00",
+      "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more."
+    },
+    {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-21T21:40:33+00:00",
+      "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting."
+    },
+    {
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "source": "CoinDesk",
+      "published": "2026-12-21T20:52:58+00:00",
+      "summary": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination."
     }
   ]
 }
