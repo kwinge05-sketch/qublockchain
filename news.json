@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-22T17:51:50+00:00",
+  "updated": "2026-12-23T17:45:55+00:00",
   "mode": "keywords",
   "items": [
+    {
+      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "source": "The Block",
+      "published": "2026-12-23T14:55:49+00:00",
+      "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades."
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-23T04:07:23+00:00",
+      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+    },
+    {
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "source": "CoinDesk",
+      "published": "2026-12-22T22:04:29+00:00",
+      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
+    },
     {
       "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
       "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
@@ -15,27 +36,6 @@
       "source": "The Block",
       "published": "2026-12-21T16:30:54+00:00",
       "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers."
-    },
-    {
-      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-      "source": "The Block",
-      "published": "2026-12-22T04:45:00+00:00",
-      "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more."
-    },
-    {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-21T21:40:33+00:00",
-      "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting."
-    },
-    {
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "source": "CoinDesk",
-      "published": "2026-12-21T20:52:58+00:00",
-      "summary": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination."
     }
   ]
 }
