@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-23T17:45:55+00:00",
+  "updated": "2026-12-24T17:34:52+00:00",
   "mode": "keywords",
   "items": [
+    {
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "source": "The Block",
+      "published": "2026-12-24T14:01:02+00:00",
+      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
+    },
     {
       "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
@@ -24,18 +31,11 @@
       "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
     },
     {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "source": "CoinDesk",
-      "published": "2026-12-22T12:23:21+00:00",
-      "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
-    },
-    {
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-      "source": "The Block",
-      "published": "2026-12-21T16:30:54+00:00",
-      "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers."
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T10:56:22+00:00",
+      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
     }
   ]
 }
