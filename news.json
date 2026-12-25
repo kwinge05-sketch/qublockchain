@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-24T17:34:52+00:00",
+  "updated": "2026-12-25T17:30:25+00:00",
   "mode": "keywords",
   "items": [
+    {
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T18:00:00+00:00",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
+    },
     {
       "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
       "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "source": "The Block",
       "published": "2026-12-24T14:01:02+00:00",
       "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
+    },
+    {
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T17:31:54+00:00",
+      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
     },
     {
       "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
@@ -17,25 +31,11 @@
       "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades."
     },
     {
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-23T04:07:23+00:00",
-      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "source": "CoinDesk",
-      "published": "2026-12-22T22:04:29+00:00",
-      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T10:56:22+00:00",
-      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "source": "Decrypt",
+      "published": "2026-12-25T16:01:04+00:00",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
     }
   ]
 }
