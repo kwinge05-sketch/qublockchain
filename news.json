@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:23:45+00:00",
+  "updated": "2026-12-29T18:35:31+00:00",
   "mode": "keywords",
   "items": [
     {
@@ -10,13 +10,6 @@
       "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks."
     },
     {
-      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-      "source": "The Block",
-      "published": "2026-12-24T14:01:02+00:00",
-      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
-    },
-    {
       "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
       "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
       "source": "Decrypt",
@@ -24,18 +17,25 @@
       "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year."
     },
     {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-26T18:00:00+00:00",
-      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
-    },
-    {
       "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
       "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
       "source": "CoinDesk",
       "published": "2026-12-28T20:34:24+00:00",
       "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said."
+    },
+    {
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "source": "The Block",
+      "published": "2026-12-26T19:09:56+00:00",
+      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+    },
+    {
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "source": "Decrypt",
+      "published": "2026-12-25T16:01:04+00:00",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
     }
   ]
 }
